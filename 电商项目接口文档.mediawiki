@@ -52,6 +52,7 @@ success
         "cartTotalPrice": 10198.33
     }
 }
+
 fail
 
 {
@@ -114,6 +115,7 @@ success
         "cartTotalPrice": 89389.75
     }
 }
+
 fail
 
 {
@@ -174,6 +176,7 @@ success
         "cartTotalPrice": 89389.75
     }
 }
+
 fail
 
 {
