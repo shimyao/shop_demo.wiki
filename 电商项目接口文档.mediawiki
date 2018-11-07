@@ -1,4 +1,4 @@
-门户_购物车接口
+# 门户_购物车接口
 1.购物车List列表
 /cart/list.do
 
@@ -424,7 +424,7 @@ fail
     "status": 10,
     "msg": "用户未登录,请登录"
 }
-后台_产品接口
+# 后台_产品接口
 1.产品list
 http://localhost:8080/manage/product/list.do
 
@@ -690,7 +690,7 @@ fail
     "msg": "error message",
     "file_path": "[real file path]"
 }
-前台_产品品接口
+# 前台_产品接口
 1.产品搜索及动态排序List
 /product/list.do
 
@@ -787,7 +787,7 @@ fail
     "status": 1,
     "msg": "该商品已下架或删除"
 }
-后台_品类接口
+# 后台_品类接口
 1.获取品类子节点(平级)
 /manage/category/get_category.do
 
@@ -906,9 +906,10 @@ fail
     "status": 1,
     "msg": "无权限"
 }
-后台_用户接口
+# 后台_用户接口
 1. 后台管理员登录
 2. 用户列表
+
 1.后台管理员登录
 /manage/user/login.do
 
@@ -1018,7 +1019,7 @@ fail
   "status": 1,
   "msg": "没有权限"
 }
-门户_用户接口
+# 门户_用户接口
 1. 登录
 2. 注册
 3. 检查用户名是否有效
@@ -1030,6 +1031,7 @@ fail
 9. 登录状态更新个人信息
 10. 获取当前登录用户的详细信息，并强制登录
 11. 退出登录
+
 1.登录
 /user/login.do
 
