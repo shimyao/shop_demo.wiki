@@ -1,4 +1,5 @@
 门户_收货地址接口
+
 1.添加地址
 /shipping/add.do
 
@@ -25,13 +26,16 @@ success
         "shippingId": 28
     }
 }
+
 fail
 
 {
     "status": 1,
     "msg": "新建地址失败"
 }
+
 2.删除地址
+
 /shipping/del.do
 
 request
@@ -45,12 +49,14 @@ success
     "status": 0,
     "msg": "删除地址成功"
 }
+
 fail
 
 {
     "status": 1,
     "msg": "删除地址失败"
 }
+
 3.登录状态更新地址
 /shipping/update.do
 
@@ -74,6 +80,7 @@ success
     "status": 0,
     "msg": "更新地址成功"
 }
+
 fail
 
 
@@ -81,6 +88,7 @@ fail
     "status": 1,
     "msg": "更新地址失败"
 }
+
 4.选中查看具体的地址
 /shipping/select.do
 
@@ -107,12 +115,14 @@ success
         "updateTime": 1485066385000
     }
 }
+
 fail
 
 {
     "status": 1,
     "msg": "请登录之后查询"
 }
+
 5.地址列表
 /shipping/list.do
 
@@ -178,13 +188,16 @@ success
         ]
     }
 }
+
 fail
 
 {
     "status": 1,
     "msg": "请登录之后查询"
 }
+
 # 门户_购物车接口
+
 1.购物车List列表
 /cart/list.do
 
@@ -245,6 +258,7 @@ fail
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+
 2.购物车添加商品
 /cart/add.do
 
@@ -308,6 +322,7 @@ fail
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+
 3.更新购物车某个产品数量
 /cart/update.do
 
@@ -369,6 +384,7 @@ fail
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+
 4.移除购物车某个产品
 /cart/delete_product.do
 
@@ -405,12 +421,14 @@ success
         "cartTotalPrice": 2999.11
     }
 }
+
 fail
 
 {
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+
 5.购物车选中某个商品
 /cart/select.do
 
@@ -447,12 +465,14 @@ success
         "cartTotalPrice": 2999.11
     }
 }
+
 fail
 
 {
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+
 6.购物车取消选中某个商品
 /cart/un_select.do
 
@@ -491,6 +511,7 @@ success
         "cartTotalPrice": 0
     }
 }
+
 fail
 
 {
@@ -523,6 +544,7 @@ fail
     "status": 10,
     "msg": "出现异常"
 }
+
 8.购物车全选
 /cart/select_all.do
 
@@ -562,12 +584,14 @@ success
         "cartTotalPrice": 2999.11
     }
 }
+
 fail
 
 {
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+
 9.购物车取消全选
 /cart/un_select_all.do
 
@@ -607,13 +631,16 @@ success
         "cartTotalPrice": 0
     }
 }
+
 fail
 
 {
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+
 # 后台_产品接口
+
 1.产品list
 http://localhost:8080/manage/product/list.do
 
@@ -672,12 +699,14 @@ success
         ]
     }
 }
+
 fail
 
 {
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+
 2.产品搜索
 http://localhost:8080/manage/product/search.do?productName=p
 
@@ -730,12 +759,14 @@ success
         ]
     }
 }
+
 fail
 
 {
     "status": 10,
     "msg": "用户未登录,请登录"
 }
+
 3.图片上传
 /manage/product/upload.do
 
@@ -756,9 +787,11 @@ success
         "url": "http://img.business.com/e6604558-c0ff-41b9-b6e1-30787a1e3412.jpg"
     }
 }
+
 fail
 
 status!=0的时候
+
 4.产品详情
 http://localhost:8080/manage/product/detail.do?productId=2
 
@@ -791,12 +824,14 @@ success
         "updateTime": "2016-11-20 14:21:53"
     }
 }
+
 fail
 
 {
     "status": 1,
     "msg": "没有权限"
 }
+
 5.产品上下架
 http://localhost:8080/manage/product/set_sale_status.do?productId=1&status=1
 
@@ -814,12 +849,14 @@ success
     "status": 0,
     "data": "修改产品状态成功"
 }
+
 fail
 
 {
     "status": 1,
     "data": "修改产品状态失败"
 }
+
 6.新增OR更新产品
 新增
 
@@ -848,12 +885,14 @@ success
     "status": 0,
     "data": "新增产品成功"
 }
+
 fail
 
 {
     "status": 1,
     "data": "更新产品失败"
 }
+
 7.富文本上传图片
 /manage/product/richtext_img_upload.do
 
@@ -872,6 +911,7 @@ success
     "msg": "上传成功",
     "success": true
 }
+
 fail
 
 {
@@ -879,7 +919,9 @@ fail
     "msg": "error message",
     "file_path": "[real file path]"
 }
+
 # 前台_产品接口
+
 1.产品搜索及动态排序List
 /product/list.do
 
@@ -944,6 +986,7 @@ fail
     "status": 1,
     "msg": "参数错误"
 }
+
 2.产品detail
 /product/detail.do
 
@@ -970,13 +1013,16 @@ success
     "updateTime": "2016-11-20 14:21:53"
   }
 }
+
 fail
 
 {
     "status": 1,
     "msg": "该商品已下架或删除"
 }
+
 # 后台_品类接口
+
 1.获取品类子节点(平级)
 /manage/category/get_category.do
 
@@ -1011,6 +1057,7 @@ success
         }
     ]
 }
+
 fail
 
 {
@@ -1023,6 +1070,7 @@ fail
     "status": 1,
     "msg": "未找到该品类"
 }
+
 2.增加节点
 /manage/category/add_category.do
 
@@ -1039,12 +1087,14 @@ success
     "status": 0,
     "msg": "添加品类成功"
 }
+
 fail
 
 {
     "status":1,
     "msg": "添加品类失败"
 }
+
 3.修改品类名字
 /manage/category/set_category_name.do
 
@@ -1061,12 +1111,14 @@ success
     "status": 0,
     "msg": "更新品类名字成功"
 }
+
 fail
 
 {
     "status": 1,
     "msg": "更新品类名字失败"
 }
+
 4.获取当前分类id及递归子节点categoryId
 /manage/category/get_deep_category.do
 
@@ -1089,13 +1141,16 @@ success
         100008
     ]
 }
+
 fail
 
 {
     "status": 1,
     "msg": "无权限"
 }
+
 # 后台_用户接口
+
 1. 后台管理员登录
 2. 用户列表
 
@@ -1121,12 +1176,14 @@ success
           "createTime":1222, "updateTime":1222
     }
 }
+
 fail
 
 {
     "status":1,
     "msg":"密码错误"
 }
+
 2.用户列表
 /manage/user/list.do
 
@@ -1194,6 +1251,7 @@ success
         ]
     }
 }
+
 fail
 
 {
@@ -1208,7 +1266,9 @@ fail
   "status": 1,
   "msg": "没有权限"
 }
+
 # 门户_用户接口
+
 1. 登录
 2. 注册
 3. 检查用户名是否有效
@@ -1242,12 +1302,14 @@ success
           "createTime":1222, "updateTime":1222
     }
 }
+
 fail
 
 {
     "status":1,
     "msg":"密码错误"
 }
+
 2.注册
 /user/register.do
 
@@ -1267,12 +1329,14 @@ success
     "status":0,
     "msg":"校验成功"
 }
+
 fail
 
 {
     "status":1,
     "msg":"用户已存在"
 }
+
 3.检查用户名是否有效
 /user/check_valid.do
 
@@ -1291,12 +1355,14 @@ success
     "status":0,
     "msg":"校验成功"
 }
+
 fail
 
 {
     "status":1,
     "msg":"用户名已存在"
 }
+
 4.获取登录用户信息
 /user/get_user_info.do
 
@@ -1317,12 +1383,14 @@ success
           "createTime":1222, "updateTime":1222
     }
 }
+
 fail
 
 {
     "status":1,
     "msg":"用户未登录，无法获取当前用户信息"
 }
+
 5.忘记密码
 /user/forget_get_question.do?username=admin
 
@@ -1337,12 +1405,14 @@ success
     "status":0,
     "data":"这里是问题"
 }
+
 fail
 
 {
     "status":1,
     "msg":"该用户未设置找回密码问题"
 }
+
 6.提交问题答案
 /user/forget_check_answer.do
 
@@ -1359,12 +1429,14 @@ success
     "status":0,
     "data":"3235ffe-fewff-ff34534"
 }
+
 fail
 
 {
     "status":1,
     "msg":"问题答案错误"
 }
+
 7.忘记密码的重设密码
 /user/forget_reset_password.do
 
@@ -1393,6 +1465,7 @@ fail
     "status":1,
     "msg":"token已经失效"
 }
+
 8.登录中状态重置密码
 /user/reset_password.do
 
@@ -1408,12 +1481,14 @@ success
     "status":0,
     "msg":"修改密码成功"
 }
+
 fail
 
 {
     "status":1,
     "msg":"旧密码输入错误"
 }
+
 9.登录状态更新个人信息
 /user/update_information.do
 
@@ -1431,12 +1506,14 @@ success
     "status":0,
     "msg":"更新个人信息成功"
 }
+
 fail
 
 {
     "status":1,
     "msg":"用户未登录"
 }
+
 10.获取当前登录用户的详细信息
 /user/get_inforamtion.do
 
@@ -1460,12 +1537,14 @@ success
           "createTime":1222, "updateTime":1222
     }
 }
+
 fail
 
 {
     "status":10,
     "msg":"用户未登录，无法获取当前用户信息,status=10强制退出"
 }
+
 11.退出登录
 /user/logout.do
 
@@ -1480,6 +1559,7 @@ success
     "status":0,
     "msg":"退出成功"
 }
+
 fail
 
 {
